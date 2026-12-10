@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <title>Seven Dental Clinic</title>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
 
     <style>
         .invoice-box {
